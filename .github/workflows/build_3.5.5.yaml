@@ -3,7 +3,7 @@ name: "Build and Test (3.5.5)"
 on:
   pull_request:
     branches:
-      - 'master'
+      - 'main'
     paths:
       - '3.5.5/**'
 
