@@ -1,0 +1,13 @@
+<project xmlns:ivy="antlib:org.apache.ivy.ant" name="hello-ivy" default="retrieve">
+    <target name="resolve">
+    <ivy:resolve file="ivy.xml" transitive="false" />
+    </target>
+    
+    <target name="retrieve">
+        <ivy:retrieve/>
+    </target>
+
+    <target name="clean">
+        <echo>Nothing to clean here.</echo>
+    </target>
+</project>

@@ -1,0 +1,16 @@
+name: "Build and Test (3.5.5)"
+
+on:
+  pull_request:
+    branches:
+      - 'main'
+    paths:
+      - '3.5.5/**'
+
+jobs:
+  run-build:
+    name: Run
+    secrets: inherit
+    uses: ./.github/workflows/main.yml
+    with:
+      spark: 3.5.5
