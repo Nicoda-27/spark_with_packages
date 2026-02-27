@@ -7,7 +7,7 @@ on:
         description: The Spark version of Spark image.
         required: true
         type: string
-        default: 3.5.5
+        default: 3.5.5_delta_spark
       repository:
         description: The registry to be published/tested. (Available only in publish/test workflow)
         required: false
