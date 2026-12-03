@@ -13,4 +13,4 @@ jobs:
     secrets: inherit
     uses: ./.github/workflows/main.yml
     with:
-      spark: 3.5.5_test
+      spark: 3.5.5
