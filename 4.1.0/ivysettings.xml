@@ -1,0 +1,15 @@
+<ivysettings>
+  <settings defaultResolver="central"/>
+  <resolvers>
+    <ibiblio name="central" m2compatible="true" />
+    <ibiblio name="dremio" root="https://maven.dremio.com/free/" m2compatible="true" />
+    <chain name="local-chain">
+        <resolver ref="central"/>
+        <resolver ref="dremio"/>
+    </chain>
+  </resolvers>
+    <modules>
+      <module organisation="com.dremio.distribution" resolver="dremio"/>
+    </modules>
+  
+</ivysettings>
