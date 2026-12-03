@@ -1,11 +1,12 @@
 <ivy-module version="2.0">
     <info organisation="org.apache" module="hello-ivy"/>
     <dependencies>
-        <dependency org="org.apache.spark" name="spark-connect_2.12" rev="3.5.2"/>
+        <dependency org="org.apache.spark" name="spark-connect_2.12" rev="3.5.5"/>
         <dependency org="org.spark-project.spark" name="unused" rev="1.0.0"/>
-        <dependency org="io.delta" name="delta-core_2.12" rev="2.3.0"/>
-        <dependency org="io.delta" name="delta-storage" rev="2.3.0"/>
-        <dependency org="org.antlr" name="antlr4-runtime" rev="4.8"/>
+        <dependency org="io.delta" name="delta-spark_2.12" rev="3.3.3"/>
+        <dependency org="io.delta" name="delta-storage" rev="3.3.3"/>
+        <dependency org="org.antlr" name="antlr4-runtime" rev="4.9.3"/>
+        <dependency org="io.unitycatalog" name="unitycatalog-spark_2.12" rev="0.2.1"/>
         <dependency org="com.dremio.distribution" name="dremio-jdbc-driver" rev="24.3.2-202401241821100032-d2d8a497"/>
         <dependency org="org.apache.arrow" name="arrow-memory-core" rev="18.3.0"/>
         <dependency org="org.slf4j" name="slf4j-api" rev="2.0.17"/>
