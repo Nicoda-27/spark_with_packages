@@ -2,14 +2,14 @@ FROM spark:3.5.5 AS build
 
 WORKDIR /opt/spark/install
 
-RUN wget https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.15-bin.tar.gz && \
-    tar xzvf apache-ant-1.10.15-bin.tar.gz && \
-    wget https://dlcdn.apache.org//ant/ivy/2.5.3/apache-ivy-2.5.3-bin.tar.gz && \
-    tar xzvf apache-ivy-2.5.3-bin.tar.gz
+RUN wget https://dlcdn.apache.org/ant/binaries/apache-ant-1.10.18-bin.tar.gz && \
+    tar xzvf apache-ant-1.10.18-bin.tar.gz && \
+    wget https://dlcdn.apache.org/ant/ivy/2.6.0/apache-ivy-2.6.0-bin.tar.gz && \
+    tar xzvf apache-ivy-2.6.0-bin.tar.gz
 
-RUN cp apache-ivy-2.5.3/ivy-2.5.3.jar apache-ant-1.10.15/lib/
+RUN cp apache-ivy-2.6.0/ivy-2.6.0.jar apache-ant-1.10.18/lib/
 
-ENV ANT_HOME=/opt/spark/install/apache-ant-1.10.15
+ENV ANT_HOME=/opt/spark/install/apache-ant-1.10.18
 ENV PATH=$PATH:$ANT_HOME/bin
 
 WORKDIR /opt/spark/packages/spark_connect
