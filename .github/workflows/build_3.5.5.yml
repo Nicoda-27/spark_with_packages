@@ -3,9 +3,9 @@ name: "Build and Test (3.5.5)"
 on:
   pull_request:
     branches:
-      - 'main'
+      - "main"
     paths:
-      - '3.5.5/**'
+      - "3.5.5/**"
 
 jobs:
   run-build:
